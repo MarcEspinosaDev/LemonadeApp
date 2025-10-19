@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Limonada</string>
+    <string name="arbol_contenido">Presiona el limonero para elegir un limón</string>
+    <string name="limon_contenido">Presiona el limón para exprimirlo</string>
+    <string name="vaso_lleno_contenido">Toca la limonada para bebertela</string>
+    <string name="vaso_vacio_contenido">Toca el vaso para volver a empezar</string>
+    <!--Descripciones-->
+    <string name="arbol_contenido_descripcion">Limonero arbol</string>
+    <string name="limon_contenido_descripcion">Limon fruta</string>
+    <string name="vaso_lleno_contenido_descripcion">vaso de limon</string>
+    <string name="vaso_vacio_contenido_descripcion">vaso vacio</string>
+</resources>
